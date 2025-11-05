@@ -1,0 +1,32 @@
+{
+  "name": "miisseligabithswan",
+  "version": "1.0.0",
+  "description": "Provide the backend server for the dress api development as mvc structure",
+  "keywords": [
+    "npm",
+    "git",
+    "node",
+    "express",
+    "dress"
+  ],
+  "license": "MIT",
+  "author": "Shivam Singh",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "test": "npm ",
+    "start": "nodemon server.js"
+  },
+  "dependencies": {
+    "bcrypt": "^6.0.0",
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.3",
+    "express": "^5.1.0",
+    "helmet": "^8.1.0",
+    "joi": "^18.0.1",
+    "jsonwebtoken": "^9.0.2",
+    "mongoose": "^8.19.3",
+    "multer": "^2.0.2",
+    "nodemon": "^3.1.10"
+  }
+}
