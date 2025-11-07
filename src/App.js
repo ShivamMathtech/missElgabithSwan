@@ -3,6 +3,7 @@ import cors from "cors";
 import dotenv from "dotenv";
 import helmet from "helmet";
 import userRouter from "./route/userRoute.js";
+import router from "./route/produt.route.js";
 
 dotenv.config();
 
@@ -17,5 +18,6 @@ app.get("/", (req, res) => {
 });
 // Additional route imports can be added here
 app.use("/api/v1", userRouter);
+app.use("/api/v1/products", router);
 
 export default app;
