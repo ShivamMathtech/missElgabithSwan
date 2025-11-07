@@ -95,16 +95,39 @@ module.exports = mongoose.model("Dress", DressSchema);
 ## Project Structure
 
 ```
-missElgabithSwan/
-├── models/
-│   └── Dress.js
-├── routes/
-│   └── dresses.js
-├── controllers/
-│   └── dressesController.js
-├── app.js
-├── server.js
-└── README.md
+G:.
+│   App.js
+│
+├───config
+│       db.config.js
+│
+├───controller
+│       product.controller.js
+│       user.Controller.js
+│
+├───middlewares
+│       admin.middleware.js
+│       auth.middleware.js
+│       upload.middleware.js
+│       validate.middleware.js
+│
+├───model
+│       Product.model.js
+│       User.model.js
+│
+├───route
+│       produt.route.js
+│       userRoute.js
+│
+├───utils
+│       jwttoken.util.js
+│       response.js
+│
+└───validators
+|        user.validator.js
+|
+
+
 ```
 
 ## Contributing
